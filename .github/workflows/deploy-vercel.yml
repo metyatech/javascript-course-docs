@@ -32,6 +32,7 @@ jobs:
         uses: metyatech/course-docs-site/.github/workflows/deploy-course.yml@production-runtime
         with:
             shared_runtime_ref: ${{ github.event_name == 'workflow_dispatch' && inputs.shared_runtime_ref || 'production-runtime' }}
+            next_public_works_base_url: https://metyatech.github.io/javascript-course-student-works
         secrets:
             VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
             VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}

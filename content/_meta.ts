@@ -9,6 +9,7 @@ const meta = {
         display: 'hidden',
     },
     docs: '学習',
+    submissions: '作品',
 };
 
 export default meta;

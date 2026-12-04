@@ -4,6 +4,10 @@ Course content repository for the JavaScript course.
 
 This repo is **content-only** (not a Next.js app). The shared site runtime lives in `metyatech/course-docs-site`.
 
+## Student works
+
+Student work data is distributed from [`metyatech/javascript-course-student-works`](https://github.com/metyatech/javascript-course-student-works) at <https://metyatech.github.io/javascript-course-student-works/works-index.json>. The existing index maps `years` to arrays of entries with `studentId` and `workPath`; it currently contains no years or student entries. Production enablement and separate storage for introductions and comments are handled later. This repository does not add or reuse Supabase settings.
+
 ## Local preview
 
 ```sh
